@@ -7,5 +7,5 @@ validator1.validation_summary()
 
 # Instance 2
 validator2 = UserInputValidator()
-validator2.validate_positive_integers(["-100", "0", "25", "40.6"])
+validator2.validate_positive_integers(["-100", "0", "apple", "40.6","100"])
 validator2.validation_summary()
