@@ -1,0 +1,23 @@
+Class: UserInputValidator
+
+Methods:
+- validate_positive_integers()
+- validation_summary()
+
+Description:
+The class UserInputValidator contains two main methods: validate_positive_integers() and validation_summary().
+
+The validate_positive_integers() method takes a list of strings as input and separates them into two categories:
+(1) valid positive integers and (2) invalid inputs. 
+This allows users to easily distinguish which entries in the list are valid numbers.
+
+The validation_summary() method displays a concise message summarizing the validation results, showing both the valid and invalid values.
+
+Example:
+After creating an instance of the UserInputValidator class, for example:
+input = ["-1", "abc", "3", "4"],
+the validate_positive_integers() method will produce:
+- Valid positive integers: ["3", "4"]
+- Invalid inputs: ["-1", "abc"]
+
+Then, calling validation_summary() will print a clear validation message summarizing these results.
